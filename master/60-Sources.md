@@ -2,9 +2,9 @@
 document_id: school_physics_en:sources
 series_id: school_physics_en:_index
 series_part: 153
-document_version: 0.1.2
+document_version: 0.1.3
 created: '2026-11-21'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Sources – School physics
 author: Stephan Kühn
 document_type: Sources
@@ -209,6 +209,11 @@ This directory lists each external URL **actually linked in the lesson drafts** 
 - [US Department of Energy – Deuterium–Tritium Fusion Fuel](https://www.energy.gov/science/doe-explainsdeuterium-tritium-fusion-fuel) · Deuterium–tritium reaction to helium and neutron; research status · Last accessed: 2026-11-21 · Content verified: 2026-11-21 · [M12-L5](30-M12-L05.md)
 - [US Department of Energy – Fission and Fusion: What is the Difference?](https://www.energy.gov/ne/articles/fission-and-fusion-what-difference) · Fission, released neutrons, chain reactions and electricity generation · Last accessed: 2026-11-21 · Content verified: 2026-11-21 · [M12-L5](30-M12-L05.md)
 - [WHO – Ionizing radiation: Questions and Answers](https://www.who.int/news-room/questions-and-answers/item/radiation-ionizing-radiation) · Biological effects, dose, exposure and contamination; medical justification · Last accessed: 2026-11-21 · Content verified: 2026-11-21 · [M12-L4](30-M12-L04.md), [M12-L6](30-M12-L06.md)
+
+- [OpenStax – Physics, 1.1 Physics: Definitions and Applications](https://openstax.org/books/physics/pages/1-1-physics-definitions-and-applications) · Scope, classical and modern physics, applications and related disciplines · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
+- [OpenStax – Physics, Chapter 4 Introduction](https://openstax.org/books/physics/pages/4-introduction) · Galileo, Kepler and Newton; motion on Earth and in space · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
+- [LIGO Lab / Caltech – Detection](https://www.ligo.caltech.edu/detection) · First direct detection of gravitational waves in 2015 · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
+- [LIGO Lab / Caltech – Timeline](https://www.ligo.caltech.edu/page/timeline) · Laser interferometry, noise sources and observing campaigns · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
 
 ## Scope and caveats {#S3}
 
